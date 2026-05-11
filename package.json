@@ -2,6 +2,10 @@
   "name": "onnistore-education",
   "private": true,
   "scripts": {
-    "dev": "npx --yes serve . -l 5173"
+    "dev": "serve . -l 5173",
+    "start": "npm run dev"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
   }
 }
